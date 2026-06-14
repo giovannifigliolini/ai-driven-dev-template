@@ -1,0 +1,46 @@
+{
+  "_comment": [
+    "Questo è un file di esempio. Copia il tuo openapi.json reale in questa cartella",
+    "con il nome 'openapi.json'. L'Analyst Agent lo leggerà automaticamente.",
+    "Se il file non è presente, l'agente segnala gli endpoint come 'da definire'",
+    "nella sezione 'Domande Aperte' del documento di analisi."
+  ],
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Nome API del Progetto",
+    "version": "1.0.0",
+    "description": "Sostituisci questo file con la specifica OpenAPI reale del tuo progetto."
+  },
+  "paths": {
+    "/api/v1/esempio": {
+      "get": {
+        "summary": "Esempio endpoint GET",
+        "operationId": "getEsempio",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EsempioDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "EsempioDto": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "nome": { "type": "string" }
+        },
+        "required": ["id", "nome"]
+      }
+    }
+  }
+}
